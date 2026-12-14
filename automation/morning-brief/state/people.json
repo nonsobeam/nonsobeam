@@ -1,7 +1,7 @@
 {
   "Geoffroy Tamburro": {"email":"geoffroy.tamburro@wetransact.io","away_start":"2026-08-24","away_end":"2026-08-28","source":"OOO auto-reply","confidence":"stated"},
   "Romain de Leusse": {"email":"romaindeleusse@wetransact.io","away_start":"2026-08-19","away_end":"2026-08-25","source":"HR PTO calendar entry","confidence":"stated"},
-  "Divyashree G": {"email":"Divyashree.G@wetransact.io","away_start":"2026-11-09","away_end":"2026-11-10","source":"HR PTO calendar entry","confidence":"stated","note":"Covering Nyx during Thaddeus's PTO."},
+  "Divyashree G": {"email":"Divyashree.G@wetransact.io","away_start":"2026-12-18","away_end":"2026-12-18","source":"HR PTO calendar","confidence":"stated"},
   "Emerald Bartolome": {"email":"emerald.bartolome@wetransact.io","away_start":"2026-08-24","away_end":"2026-08-25","source":"HR/calendar all-day event","confidence":"stated"},
   "Thomas Matthieu Roche": {"email":"thomas.roche@wetransact.io","away_start":"2026-08-26","away_end":"2026-08-29","source":"HR PTO calendar entry","confidence":"stated"},
   "Sarah Christiansen": {"email":"sarah.christiansen@professional.me","away_start":null,"away_end":"2026-09-01","source":"OOO auto-reply","confidence":"stated"},
@@ -13,7 +13,7 @@
   "Thaddeus Uzornne": {"email":"Thaddeus.Uzornne@wetransact.io","away_start":"2026-10-30","away_end":"2026-11-23","source":"HR calendar 'Thaddeus Uzornne PTO' 2-23 Nov + own emails ('out from Friday 30 October')","confidence":"stated","note":"Back 24 Nov. Mailbox calendar now shows W. Central Africa time (UTC+1)."},
   "WeTransact Offsite (Troia)": {"email":null,"away_start":"2026-10-12","away_end":"2026-10-16","source":"Thaddeus's own 'Declined (Away)' auto-replies + cancelled/mixed-up customer sessions (KBM Kw, Model ML)","confidence":"stated","note":"Company-wide offsite causing reduced availability across the CS/Sales team this week. Directly impacted Thaddeus's own responsiveness -- cancelled the KBM Kw kickoff morning-of, then missed the rescheduled session too, and Model ML's Tuesday commercial call got auto-declined and rebooked."},
   "Khaled Ibrahim Abed": {"email":"kabed@kbm-kw.com","away_start":"2026-10-15","away_end":"2026-10-30","source":"OOO auto-reply","confidence":"stated"},
-  "Afareen Assi": {"email":"Afareen.Assi@theaccessgroup.com","away_start":"2026-10-19","away_end":"2026-10-23","source":"OOO auto-reply + her own note (back the week of 26 Oct)","confidence":"inferred"},
+  "Afareen Assi": {"email":"Afareen.Assi@theaccessgroup.com","away_start":"2026-12-14","away_end":"2026-12-18","source":"COINS thread (on leave this week)","confidence":"inferred"},
   "Claire Ginn-Langlands": {"email":"clarginn@microsoft.com","away_start":"2026-10-20","away_end":null,"source":"OOO auto-reply (annual leave, no return date)","confidence":"stated"},
   "Shannon Conboy": {"email":"shannon.conboy@convertr.io","away_start":null,"away_end":"2026-10-20","source":"OOO auto-reply","confidence":"stated"},
   "Jono Pepper": {"email":"jono@wordsmith.ai","away_start":"2026-10-22","away_end":"2026-10-29","source":"OOO auto-reply","confidence":"stated"},
@@ -25,5 +25,11 @@
   "Selin Gumus": {"email":"selin.gumus@tdsynnex.com","away_start":null,"away_end":"2026-10-30","source":"OOO auto-reply (public holiday, 'till Friday')","confidence":"inferred"},
   "Julien Jaacks": {"email":"julien@sea-sentinel.ai","away_start":"2026-11-13","away_end":null,"source":"Thomas's forwarded context","confidence":"stated"},
   "Jon Stokes": {"email":null,"away_start":null,"away_end":null,"source":"Luke Turner (Culture.ai), 23 Nov: on annual leave","confidence":"stated"},
-  "Mark Chevis": {"email":null,"away_start":null,"away_end":null,"source":"Unily thread 16 Nov: on annual leave","confidence":"stated"}
+  "Mark Chevis": {"email":null,"away_start":null,"away_end":null,"source":"Unily thread 16 Nov: on annual leave","confidence":"stated"},
+  "Alexandre Pascal": {"email":"Alexandre.Pascal@wetransact.io","away_start":"2026-12-14","away_end":"2027-01-01","source":"HR PTO calendar","confidence":"stated"},
+  "Saffron Senior": {"email":null,"away_start":null,"away_end":"2026-12-17","source":"OOO auto-reply","confidence":"stated"},
+  "Abi Yogarajah": {"email":null,"away_start":null,"away_end":"2026-12-18","source":"OOO auto-reply","confidence":"stated"},
+  "Rita (MercuriDash)": {"email":null,"away_start":"2026-12-04","away_end":"2026-12-18","source":"own email (~2 weeks)","confidence":"inferred"},
+  "Monika Rumianowska": {"email":null,"away_start":"2026-12-23","away_end":"2027-01-03","source":"Preservica thread","confidence":"stated"},
+  "Vikas Arora": {"email":"v-vikasarora@microsoft.com","away_start":null,"away_end":"2026-12-15","source":"OOO auto-reply","confidence":"stated"}
 }
