@@ -31,5 +31,10 @@
   "Abi Yogarajah": {"email":null,"away_start":null,"away_end":"2026-12-18","source":"OOO auto-reply","confidence":"stated"},
   "Rita (MercuriDash)": {"email":null,"away_start":"2026-12-04","away_end":"2026-12-18","source":"own email (~2 weeks)","confidence":"inferred"},
   "Monika Rumianowska": {"email":null,"away_start":"2026-12-23","away_end":"2027-01-03","source":"Preservica thread","confidence":"stated"},
-  "Vikas Arora": {"email":"v-vikasarora@microsoft.com","away_start":null,"away_end":"2026-12-15","source":"OOO auto-reply","confidence":"stated"}
+  "Vikas Arora": {"email":"v-vikasarora@microsoft.com","away_start":null,"away_end":"2026-12-15","source":"OOO auto-reply","confidence":"stated"},
+  "Thomas Roche": {"email":"thomas.roche@wetransact.io","away_start":"2026-12-21","away_end":"2027-01-05","source":"Customer emails (14-16 Dec)","confidence":"stated"},
+  "Kishan Patel": {"email":"Kishan.Patel@ipintegration.com","away_start":"2026-12-21","away_end":"2027-01-04","source":"Email signature","confidence":"stated"},
+  "Ma. Franz Aira Guevarra": {"email":null,"away_start":"2026-12-18","away_end":"2026-12-31","source":"HR PTO calendar entry","confidence":"stated"},
+  "Honey Grace Batiao": {"email":null,"away_start":"2026-12-18","away_end":"2027-01-01","source":"HR PTO calendar entry","confidence":"stated"},
+  "Juan Jose Castiblanques": {"email":"juan.castiblanques@wetransact.io","away_start":"2026-12-18","away_end":"2026-12-18","source":"Calendar OoO","confidence":"stated"}
 }
