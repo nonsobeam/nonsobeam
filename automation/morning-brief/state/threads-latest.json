@@ -1,66 +1,5 @@
 [
   {
-    "thread_key": "3396a6e7a2361580",
-    "thread_key_derivation": "sha256(normalized_subject + '|' + sorted_participant_domains)[:16]",
-    "normalized_subject": "re: g2m - ai build and publish program",
-    "participant_domains": [
-      "wetransact.io"
-    ],
-    "subject": "Re: G2M - AI Build and Publish Program",
-    "from": "Javier Albaladejo",
-    "account": "G2M Insights (internal)",
-    "next_step_owner": "Thaddeus",
-    "next_step_owner_confidence": "stated -- direct ask",
-    "first_inbound_at": "2026-12-03T13:49:26Z",
-    "anchor_at": "2026-12-03T13:49:26Z",
-    "anchor_is_after_hours": false,
-    "replied_at": null,
-    "working_hours_elapsed": 85.18,
-    "sla_status": "Breached",
-    "note": "Javier: B&P incentive greyed out, partner location 6169940 missing. No reply seen through 17 Dec. Ages out of the 14-day window at 13:49 today, then carried forward."
-  },
-  {
-    "thread_key": "573190f63f22ac9b",
-    "thread_key_derivation": "sha256(normalized_subject + '|' + sorted_participant_domains)[:16]",
-    "normalized_subject": "marielle kokos and abel delannoy : build and publish",
-    "participant_domains": [
-      "wetransact.io"
-    ],
-    "subject": "Marielle Kokos and Abel Delannoy : Build and Publish",
-    "from": "Marielle Kokos",
-    "account": "Kai Health",
-    "next_step_owner": "Thaddeus",
-    "next_step_owner_confidence": "stated -- direct ask",
-    "first_inbound_at": "2026-12-04T17:38:46Z",
-    "anchor_at": "2026-12-04T17:38:46Z",
-    "anchor_is_after_hours": false,
-    "replied_at": null,
-    "working_hours_elapsed": 72.35,
-    "sla_status": "Breached",
-    "note": "Build & Publish claim document upload stuck on 'uploading'. No reply seen through 17 Dec. Ages out of the 14-day window on 18 Dec, then carried forward."
-  },
-  {
-    "thread_key": "9b377ca8bcf94125",
-    "thread_key_derivation": "sha256(normalized_subject + '|' + sorted_participant_domains)[:16]",
-    "normalized_subject": "aw: recap of today's session & next steps",
-    "participant_domains": [
-      "kronmuellers.eu",
-      "wetransact.io"
-    ],
-    "subject": "AW: Recap of today's session & next steps",
-    "from": "Anne Kronmüller",
-    "account": "KB Synotec / Kronmüller",
-    "next_step_owner": "Thaddeus",
-    "next_step_owner_confidence": "stated -- direct ask",
-    "first_inbound_at": "2026-12-09T12:37:10Z",
-    "anchor_at": "2026-12-09T12:37:10Z",
-    "anchor_is_after_hours": false,
-    "replied_at": null,
-    "working_hours_elapsed": 50.38,
-    "sla_status": "Breached",
-    "note": "Anne wants the videos and guides BEFORE any meeting, plus a fix for Tomas's login. Not seen sent as of 17 Dec (no email to Anne in Sent 14-16 Dec). GTM School invite promised 30 Nov also not seen."
-  },
-  {
     "thread_key": "7b3c9e1a5f08d246",
     "thread_key_derivation": "sha256(normalized_subject + '|' + sorted_participant_domains)[:16]",
     "normalized_subject": "scope email | urgent – aglae ai – cancellation and refund",
@@ -526,6 +465,73 @@
     "working_hours_elapsed": 1.03,
     "sla_status": "Replied",
     "note": "US business location verified; you asked Microsoft to close case 2612030050000486. Refine onboarding session booked with Stefan (accepted 16 Dec). Recap of remaining actions sent 15 Dec."
+  },
+  {
+    "thread_key": "3396a6e7a2361580",
+    "thread_key_derivation": "sha256(normalized_subject + '|' + sorted_participant_domains)[:16]",
+    "normalized_subject": "re: g2m - ai build and publish program",
+    "participant_domains": [
+      "wetransact.io"
+    ],
+    "subject": "Re: G2M - AI Build and Publish Program",
+    "from": "Javier Albaladejo",
+    "account": "G2M Insights (internal)",
+    "next_step_owner": "Thaddeus",
+    "next_step_owner_confidence": "stated -- direct ask",
+    "first_inbound_at": "2026-12-03T13:49:26Z",
+    "anchor_at": "2026-12-03T13:49:26Z",
+    "anchor_is_after_hours": false,
+    "replied_at": null,
+    "working_hours_elapsed": 85.18,
+    "sla_status": "No reply needed",
+    "note": "Javier: B&P incentive greyed out, partner location 6169940 missing. No reply seen through 17 Dec. Ages out of the 14-day window at 13:49 today, then carried forward. UPDATE 18 Dec: Handled by colleague: Ruby Sran answered Javier's G2M question (per Thaddeus, 18 Dec).",
+    "no_reply_reason": "Handled by colleague: Ruby Sran answered Javier's G2M question (per Thaddeus, 18 Dec).",
+    "handled_by_colleague": "Ruby Sran"
+  },
+  {
+    "thread_key": "573190f63f22ac9b",
+    "thread_key_derivation": "sha256(normalized_subject + '|' + sorted_participant_domains)[:16]",
+    "normalized_subject": "marielle kokos and abel delannoy : build and publish",
+    "participant_domains": [
+      "wetransact.io"
+    ],
+    "subject": "Marielle Kokos and Abel Delannoy : Build and Publish",
+    "from": "Marielle Kokos",
+    "account": "Kai Health",
+    "next_step_owner": "Thaddeus",
+    "next_step_owner_confidence": "stated -- direct ask",
+    "first_inbound_at": "2026-12-04T17:38:46Z",
+    "anchor_at": "2026-12-04T17:38:46Z",
+    "anchor_is_after_hours": false,
+    "replied_at": null,
+    "working_hours_elapsed": 72.35,
+    "sla_status": "No reply needed",
+    "note": "Build & Publish claim document upload stuck on 'uploading'. No reply seen through 17 Dec. Ages out of the 14-day window on 18 Dec, then carried forward. UPDATE 18 Dec: Resolved: Kai Health's claim upload issue is solved (per Thaddeus, 18 Dec).",
+    "no_reply_reason": "Resolved: Kai Health's claim upload issue is solved (per Thaddeus, 18 Dec).",
+    "handled_by_colleague": "Resolved"
+  },
+  {
+    "thread_key": "9b377ca8bcf94125",
+    "thread_key_derivation": "sha256(normalized_subject + '|' + sorted_participant_domains)[:16]",
+    "normalized_subject": "aw: recap of today's session & next steps",
+    "participant_domains": [
+      "kronmuellers.eu",
+      "wetransact.io"
+    ],
+    "subject": "AW: Recap of today's session & next steps",
+    "from": "Anne Kronmüller",
+    "account": "KB Synotec / Kronmüller",
+    "next_step_owner": "Thaddeus",
+    "next_step_owner_confidence": "stated -- direct ask",
+    "first_inbound_at": "2026-12-09T12:37:10Z",
+    "anchor_at": "2026-12-09T12:37:10Z",
+    "anchor_is_after_hours": false,
+    "replied_at": null,
+    "working_hours_elapsed": 50.38,
+    "sla_status": "No reply needed",
+    "note": "Anne wants the videos and guides BEFORE any meeting, plus a fix for Tomas's login. Not seen sent as of 17 Dec (no email to Anne in Sent 14-16 Dec). GTM School invite promised 30 Nov also not seen. UPDATE 18 Dec: Handled by colleague: Thomas Roche answered Anne's question (per Thaddeus, 18 Dec).",
+    "no_reply_reason": "Handled by colleague: Thomas Roche answered Anne's question (per Thaddeus, 18 Dec).",
+    "handled_by_colleague": "Thomas Roche"
   },
   {
     "thread_key": "71b9ff98a288b206",
